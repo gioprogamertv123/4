@@ -1,0 +1,152 @@
+.container {
+    background-color: white;
+    width: 500px; 
+    height: 650px;
+    margin-top: 120px;
+    border-radius: 15px;
+    font-family: "Poppins";
+    margin-left: 40%;
+}
+
+.twitter-logo {
+    width: 60px;
+    height: auto;
+    margin-top: 10px;
+}
+
+.signintwitter {
+    margin-bottom: 50px;
+    font-size: 28px;
+}
+
+.signingoogle {
+    width: 350px;
+    height: 45px;
+    border-radius: 30px;
+    border: 1px solid black;
+    background-color: white;
+    position: absolute;
+    top: 1px;
+    margin-top: 32vh;
+    margin-left: 7.5vh;
+    font-size: 17px;
+    font-family: "Poppins";
+}
+
+.google-logo {
+    width: 35px;
+    height: auto;
+    position: absolute;
+    top: 1px;
+    margin-left: 13.5vh;
+    margin-top: 32.5vh
+}
+
+.signinapple {
+    width: 350px;
+    height: 45px;
+    border-radius: 30px;
+    border: 1px solid black;
+    background-color: white;
+    position: absolute;
+    top: 1px;
+    margin-top: 40vh;
+    margin-left: 7.5vh;
+    font-size: 17px;
+    font-family: "Poppins";
+}
+
+.apple-logo {
+    width: 60px;
+    height: auto;
+    position: absolute;
+    top: 1px;
+    margin-left: 12.5vh;
+    margin-top: 40.5vh;
+}
+
+.line1 {
+    width: 160px;
+    height: 1.2px;
+    background-color: rgb(31, 30, 30);
+    margin-top: 200px;
+    margin-left: 7.5vh;
+}
+
+.line2 {
+    width: 160px;
+    height: 1px;
+    background-color: rgb(31, 30, 30);
+    margin-left: 30vh;
+}
+
+.or {
+    margin-left: 26.5vh; 
+    top: 1px;
+    position: absolute;
+    margin-top: 49vh;
+    font-family: "Poppins";
+}
+
+.textbox {
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 4px;
+    width: 370px;
+    height: 45px;
+    margin-top: 20px;
+    margin-left: 7vh;
+    font-family: "Poppins";
+    font-size: 15px;
+}
+
+.next {
+    width: 370px;
+    height: 45px;
+    border-radius: 30px;
+    border: 1px solid black;
+    background-color: black;
+    position: absolute;
+    top: 1px;
+    margin-top: 60vh;
+    font-size: 13px;
+    color: white;
+    left: 91vh;
+    font-family: "Poppins";
+}
+
+.passwordforgot {
+    width: 370px;
+    height: 45px;
+    border-radius: 30px;
+    border: 1px solid black;
+    background-color: white;
+    position: absolute;
+    top: 1px;
+    margin-top: 67vh;
+    font-size: 13px;
+    color: black;
+    left: 91vh;
+    font-family: "Poppins";
+}
+
+.noaccount {
+    font-family: "Poppins";
+    font-size: 14.5px;
+    position: absolute;
+    top: 1px; 
+    margin-top: 76vh;
+    margin-left: 8vh;
+}
+
+.signupno {
+    font-family: "Poppins";
+    font-size: 14.5px;
+    position: absolute;
+    top: 1px; 
+    margin-top: 76vh;
+    left: 111vh;
+    color: blue;
+    
+}
